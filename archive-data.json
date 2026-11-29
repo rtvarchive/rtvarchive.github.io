@@ -403,6 +403,16 @@
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_kF3w8Uqdjv6wAJ3XmefiojbL_OvMonfdg"
         }
       ]
-    }
+	},
+	{
+      "id": "P-017",
+      "name": "Dumbrava Disko",
+      "albums": [
+        {
+          "title": "Trandafir Electric",
+          "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_ld5AsMchyWbvEas7Q5ciIK58q0Om0ZVnA&si=CbsRef9P0qUyyVK4&drli=1"
+        }
+      ]  
+    },
   ]
 }
