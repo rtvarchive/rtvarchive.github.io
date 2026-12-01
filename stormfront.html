@@ -112,19 +112,19 @@
           <div class="project-detail-info">
             <h2 class="artist-card__name">Storm Front</h2>
             <p class="artist-card__genre">Hard Rock · Power Ballad</p>
-            <p class="artist-card__status" data-status="soon" data-testid="project-status">SOON</p>
+            <p class="artist-card__status" data-status="available" data-testid="project-status">AVAILABLE / LISTEN</p>
             <div class="artist-card__bio">
               <p>(Штормовой Фронт) — a rock band of the early 1990s, built at the intersection of melodic hard rock and the power ballad. Expressive male vocals, electric guitars, live drums and emotional solos carry songs about love, memory, faith and the need to keep moving forward when simple answers are no longer enough.</p>
             </div>
 
             <!-- STREAMING / LISTEN -->
             <div class="project-streaming">
-              <p class="project-streaming__label">SOON</p>
+              <p class="project-streaming__label">LISTEN TO STORM FRONT</p>
               <div class="project-streaming__links">
-                <button type="button" class="stream-pill is-disabled" data-testid="listen-button" disabled>Listen on YouTube & Audius →</button>
+                <button type="button" class="stream-pill" onclick="openListenModal()" style="font-size: 1.1em; padding: 1rem 2rem; cursor: pointer; background: transparent;" data-testid="listen-button">Listen on YouTube & Audius →</button>
               </div>
               <p class="project-streaming__availability">
-                Streaming links will be added closer to release.
+                We are currently working to make these recordings available on the remaining major streaming platforms.
               </p>
             </div>
           </div>
@@ -254,7 +254,7 @@
     </div>
   </footer>
 
-  <!-- МОДАЛЬНОЕ ОКНО (ГОТОВО К БУДУЩЕМУ РЕЛИЗУ) -->
+  <!-- МОДАЛЬНОЕ ОКНО -->
   <div id="listen-modal" class="modal" data-testid="listen-modal">
     <div class="modal-content" style="text-align: center;">
       <span class="close-btn" onclick="closeListenModal()" data-testid="modal-close">&times;</span>
@@ -265,8 +265,8 @@
       <p style="color: var(--text-300); margin-bottom: 2rem;">Hard Rock (1993–1994)</p>
 
       <div class="project-streaming__links" style="justify-content: center; gap: 1rem; display: flex; flex-wrap: wrap;" data-testid="platform-links">
-        <span class="stream-pill is-disabled">YouTube</span>
-        <span class="stream-pill is-disabled">Audius</span>
+        <a class="stream-pill" href="https://youtube.com/playlist?list=PLOhvCfK5eJLY&si=rpRl4alcTJBrkhIO" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="stream-pill" href="https://audius.co/rtv.archive/playlist/штормовой-фронт" target="_blank" rel="noopener noreferrer">Audius</a>
       </div>
 
       <div style="margin-top: 2rem;">
