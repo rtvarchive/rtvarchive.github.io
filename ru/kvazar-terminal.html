@@ -119,7 +119,7 @@
           07. Диагностика<br>
           08. Сброс
         </p>
-        <p>> Текущее состояние: <span class="highlight">5 из 8 треков</span> успешно извлечены и очищены. Оставшиеся 3 всё ещё заблокированы в повреждённых секторах. Восстановление продолжается.</p>
+         <p>> Текущее состояние: <span class="highlight">6 из 8 треков</span> успешно извлечены и очищены. Оставшиеся 2 всё ещё заблокированы в повреждённых секторах. Восстановление продолжается.</p>
         
         <hr style="border-color: var(--line-mid); margin: 2rem 0;">
 
@@ -127,14 +127,17 @@
         <p>> Это не просто приложение. Это прямой доступ к внутреннему протоколу архива.</p>
       </div>
 
-      <div style="text-align: center; margin-top: 4rem;">
-        <a href="https://github.com/rtvarchive/rtvarchive.github.io/releases/download/Kvazar-580/Kvazar-580_v2.0_021226.apk" class="stream-pill" style="background: var(--neon-magenta); border-color: var(--neon-magenta); color: #fff; font-weight: 600; padding: 1.2rem 3rem; font-size: 1rem;">
+            <div style="text-align: center; margin-top: 4rem; display: flex; flex-direction: column; gap: 1rem; align-items: center;">
+        <a href="https://github.com/rtvarchive/rtvarchive.github.io/releases/download/Kvazar-580/Kvazar-580_v2.0_021226.apk" class="stream-pill" style="background: var(--neon-magenta); border-color: var(--neon-magenta); color: #fff; font-weight: 600; padding: 1.2rem 3rem; font-size: 1rem; width: 100%; max-width: 400px;">
           📟 СКАЧАТЬ ПУЛЬТ УПРАВЛЕНИЯ (APK) ↓
         </a>
+        <button type="button" class="stream-pill" onclick="openManual()" style="background: transparent; border-color: var(--neon-cyan); color: var(--neon-cyan); font-weight: 600; padding: 1rem 2rem; font-size: 0.9rem; cursor: pointer; width: 100%; max-width: 400px;">
+          📖 ТЕХНИЧЕСКИЙ ПАСПОРТ / РУКОВОДСТВО АРХИВАРИУСА
+        </button>
       </div>
 
-      <div class="disclaimer-box">
-        <p><strong>Дисклеймер:</strong> КВАЗАР-580 — художественный вымысел и часть вселенной RADIUS ARCHIVE. Мобильное приложение является реальным, полностью функциональным офлайн-инструментом (Планировщик недели, Входящие, Список покупок), собранным на HTML/CSS/JS и Capacitor. Оно распространяется бесплатно как интерактивная часть лора. Упоминание «5 из 8 треков» относится к будущему вымышленному музыкальному релизу.</p>
+      <      <div class="disclaimer-box">
+        <p><strong>Дисклеймер:</strong> КВАЗАР-580 — художественный вымысел и часть вселенной RADIUS ARCHIVE. Мобильное приложение является реальным, полностью функциональным офлайн-инструментом (Планировщик недели, Входящие, Список покупок), собранным на HTML/CSS/JS и Capacitor. Оно распространяется бесплатно как интерактивная часть лора. Упоминание «6 из 8 треков» относится к будущему вымышленному музыкальному релизу.</p>
         <p style="margin-top: 1rem; font-size: 0.75rem;">* Требуется Android 8.0+. Разрешите установку из неизвестных источников.</p>
       </div>
 
@@ -149,6 +152,117 @@
       <span><a href="index.html" style="color: var(--neon-cyan); text-decoration: none;">ВЕРНУТЬСЯ В АРХИВ</a></span>
     </div>
   </footer>
+  
+      <!-- ═══ МОДАЛКА: ТЕХПАСПОРТ (ПЕРГАМЕНТ) ═══ -->
+  <div id="manual-overlay" class="manual-overlay">
+    <div class="manual-box">
+      
+      <div class="manual-header">
+        <div class="manual-stamp">СОВЕРШЕННО СЕКРЕТНО · НИИ-9</div>
+        <h2 class="manual-title">КВАЗАР-580</h2>
+        <div class="manual-sub">ТЕХНИЧЕСКИЙ ПАСПОРТ · РУКОВОДСТВО АРХИВАРИУСА · V 2.0</div>
+      </div>
 
+      <div class="manual-body">
+        <h3>§ 1. НАЗНАЧЕНИЕ И ХАРАКТЕРИСТИКИ</h3>
+        <p><b>КВАЗАР-580</b> — самодельный диагностический терминал, изготовленный в Студии «Магнитон» (НИИ-9) в начале 1990-х годов. Предназначен для планирования рабочих смен, учёта материальных ценностей и обработки входящих сигналов.</p>
+        <ul class="manual-spec-list">
+          <li><span>Источник:</span> НИИ-9 · Студия «Магнитон» (1991)</li>
+          <li><span>Память:</span> Локальный накопитель (офлайн, без потери при очистке кэша)</li>
+          <li><span>Прошивка:</span> v2.0 (2026)</li>
+          <li><span>Особенности:</span> Нативные уведомления, RU/EN, темы День/Ночь</li>
+        </ul>
+
+        <h3>§ 2. МОДУЛЬ «ПОТОК» (ВХОДЯЩИЕ)</h3>
+        <p>Основной модуль приёма сырых сигналов. Задачи сортируются по важности.</p>
+        <ul>
+          <li><b>Приоритет:</b> Используйте цветовые маркеры на левой грани (Красный — Критично, Жёлтый — Важно, Зелёный — Когда-нибудь).</li>
+          <li><b>Отложить (⏰):</b> Задачу можно отложить на 1 час, до завтра или на неделю. Отложенные задачи перемещаются в сворачиваемую панель внизу.</li>
+          <li><b>Нативный пуш:</b> В мобильной версии (Android/Capacitor) при истечении времени «отложенной» задачи приходит реальное системное уведомление — даже если приложение закрыто.</li>
+        </ul>
+        
+        <div class="manual-scheme">
+          <div class="scheme-row">
+            <div class="scheme-cell">СИГНАЛ<br>(Инбокс)</div>
+            <div class="scheme-arrow">→</div>
+            <div class="scheme-cell">ОТЛОЖИТЬ<br>(⏰)</div>
+            <div class="scheme-arrow">→</div>
+            <div class="scheme-cell">PUSH-УВЕДОМЛЕНИЕ<br>(Android)</div>
+          </div>
+          <div class="scheme-caption">Рис. 1 — Механизм отложенных задач и уведомлений</div>
+        </div>
+
+        <h3>§ 3. МОДУЛЬ «ЖУРНАЛ» (СЕССИИ)</h3>
+        <p>Недельный планировщик в виде аккордеона по дням. Навигация по неделям — стрелки (← →).</p>
+        <ul>
+          <li><b>Перенести (→):</b> Назначить сигнал на любой конкретный календарный день (только будущие даты). Задачи на текущую неделю попадают в текущую смену; на будущие даты — в панель «Будущие смены».</li>
+          <li><b>Перенос (Rollover):</b> Незавершённые задачи из прошлых дней автоматически переносятся на текущий день. Функцию можно включить или отключить.</li>
+        </ul>
+
+        <div class="manual-scheme">
+          <div class="scheme-row">
+            <div class="scheme-cell">ПОТОК<br>(Без даты)</div>
+            <div class="scheme-arrow">→</div>
+            <div class="scheme-cell">ПЕРЕНЕСТИ (→)<br>Выбор даты</div>
+            <div class="scheme-arrow down">↓</div>
+          </div>
+          <div class="scheme-row" style="margin-top: 4px;">
+            <div class="scheme-cell dim-cell">ПРОШЛОЕ<br>(Заблокировано)</div>
+            <div class="scheme-arrow">|</div>
+            <div class="scheme-cell">СЕГОДНЯ / БУДУЩЕЕ<br>(Журнал / Будущие смены)</div>
+          </div>
+          <div class="scheme-caption">Рис. 2 — Маршрутизация задачи через календарь</div>
+        </div>
+
+                <h3>§ 4. МОДУЛЬ «РЕЕСТР» (СПИСОК ПОКУПОК)</h3>
+        <p>Список закупок с автоматической категоризацией на основе алгоритма корневого сопоставления.</p>
+        <ul>
+          <li><b>Категории:</b> Позиции автоматически группируются по 9 категориям. Фильтрация — чипсами сверху.</li>
+          <li><b>Количество:</b> Поддерживает смешанный ввод — можно указать «3», «1 кг» или «2 литра».</li>
+          <li><b>Словарь (⚙️):</b> Система запоминает ваши ручные исправления категорий. Можно добавлять новые корневые слова.</li>
+          <li><b>Обмен данными (💾):</b> Экспорт/импорт только списка покупок в виде текста.</li>
+        </ul>
+
+        <div class="manual-scheme">
+          <div class="scheme-row">
+            <div class="scheme-cell">Ввод:<br>«Молоко»</div>
+            <div class="scheme-arrow">→</div>
+            <div class="scheme-cell">Проверка словаря<br>(Корневое совпадение)</div>
+            <div class="scheme-arrow">→</div>
+            <div class="scheme-cell">Категория:<br>«Молочка»</div>
+          </div>
+          <div class="scheme-caption">Рис. 3 — Умная авто-категоризация</div>
+        </div>
+
+        <h3>§ 5. ГЛОБАЛЬНОЕ УПРАВЛЕНИЕ ДАННЫМИ (ПОЛНЫЙ БЭКАП)</h3>
+        <p>Для переноса всех данных на другое устройство (или сохранения резервной копии) используйте <b>иконку 💾 в футере</b>. Это создаёт <b>полный JSON-бэкап</b> всей базы данных (все вкладки, настройки, заметки и словарь).</p>
+        <ul>
+          <li><b>Экспорт:</b> Копирует JSON в буфер обмена.</li>
+          <li><b>Импорт:</b> Вставьте JSON, чтобы полностью восстановить сессию на новом устройстве.</li>
+        </ul>
+
+        <h3>§ 6. ЖУРНАЛ ЗАМЕТОК</h3>
+        <p>Виртуальный блокнот на 3 страницы для записи наблюдений. Данные сохраняются автоматически.</p>
+
+        <h3>§ 7. КОДЫ ДОСТУПА</h3>
+        <p>Для получения уровня доступа <b>АРХИВАРИУС</b> введите один из кодов в поле входящего потока:</p>
+        <ul>
+          <li><b>580</b> (Индекс устройства)</li>
+          <li><b>квазар</b> (RU) / <b>kvazar</b> (EN)</li>
+        </ul>
+        <p>Внимание: не отключайте питание во время записи.</p>
+      </div>
+
+      <div class="manual-footer">
+        ОСН. 1976 · РАДИНСК · НИИ-9<br>
+        6 ИЗ 8 ТРЕКОВ ВОССТАНОВЛЕНО · ВОССТАНОВЛЕНИЕ ПРОДОЛЖАЕТСЯ
+      </div>
+
+      <button type="button" class="manual-close-btn" onclick="closeManual()">ЗАКРЫТЬ РУКОВОДСТВО</button>
+
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>
