@@ -2,6 +2,25 @@
 (function () {
   'use strict';
   
+    // =========================================================
+  // МОДАЛКА: ТЕХПАСПОРТ (ПЕРГАМЕНТ) — ГЛОБАЛЬНЫЕ ФУНКЦИИ
+  // =========================================================
+  window.openManual = function() {
+    const overlay = document.getElementById('manual-overlay');
+    if (overlay) {
+      overlay.classList.add('is-active');
+      document.body.style.overflow = 'hidden';
+    }
+  };
+
+  window.closeManual = function() {
+    const overlay = document.getElementById('manual-overlay');
+    if (overlay) {
+      overlay.classList.remove('is-active');
+      document.body.style.overflow = '';
+    }
+  };
+  
   // ==========================================
   // RADIUS ARCHIVE: Console Easter Egg
   // ==========================================
@@ -391,5 +410,27 @@ document.addEventListener('click', function(e) {
     btn.textContent = btn.textContent.includes('less') ? '+ Show all illustrations' : '+ Показать все иллюстрации';
   }
 });
+
+  // =========================================================
+  // МОДАЛКА: ТЕХПАСПОРТ (ПЕРГАМЕНТ) — ОБРАБОТЧИКИ
+  // =========================================================
+  document.addEventListener('DOMContentLoaded', () => {
+    const overlay = document.getElementById('manual-overlay');
+    if (!overlay) return; // Если на странице нет техпаспорта, выходим
+
+    // Закрытие по клику на фон
+    overlay.addEventListener('click', function(e) {
+      if (e.target === overlay) {
+        window.closeManual();
+      }
+    });
+
+    // Закрытие по нажатию Escape
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && overlay.classList.contains('is-active')) {
+        window.closeManual();
+      }
+    });
+  });
 
 })(); // Закрываем основную функцию
