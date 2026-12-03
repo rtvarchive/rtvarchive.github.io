@@ -3419,3 +3419,329 @@ body.day-mode .vu-meter-bar {
   display: none !important;
 }
 
+/* ═══ МОДАЛКА: ТЕХПАСПОРТ (ПЕРГАМЕНТ) ═══ */
+.manual-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 13, 20, 0.85);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.manual-overlay.is-active {
+  display: flex;
+  opacity: 1;
+}
+
+.manual-box {
+  background-color: #f4ece0;
+  /* Имитация линий тетради */
+  background-image: repeating-linear-gradient(to bottom, transparent 0 27px, rgba(90, 70, 40, 0.12) 27px 28px);
+  color: #1a1816;
+  border: 1px solid #c9b99a;
+  border-top: 4px solid #7a5a2a;
+  width: 100%;
+  max-width: 800px;
+  height: 90vh;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), inset 0 0 40px rgba(90, 60, 20, 0.15);
+  transform: rotate(-0.3deg);
+  position: relative;
+  /* Потертые края (радиальные градиенты) */
+  background-image: 
+    repeating-linear-gradient(to bottom, transparent 0 27px, rgba(90, 70, 40, 0.12) 27px 28px),
+    radial-gradient(circle at 10% 10%, rgba(120, 90, 50, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(120, 90, 50, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(120, 90, 50, 0.03) 0%, transparent 60%);
+}
+
+.manual-header {
+  text-align: center;
+  border-bottom: 2px double #7a5a2a;
+  padding: 15px 15px 10px;
+  margin-bottom: 15px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.manual-stamp {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: 2px solid #a02a1f;
+  color: #a02a1f;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: bold;
+  transform: rotate(10deg);
+  opacity: 0.8;
+  letter-spacing: 1px;
+  font-family: var(--ff-mono);
+  text-transform: uppercase;
+}
+
+.manual-title {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin: 0;
+  color: #1a1816;
+  font-family: 'Courier New', 'Consolas', monospace;
+}
+
+.manual-sub {
+  font-size: 10px;
+  color: #7a5a2a;
+  letter-spacing: 1px;
+  margin-top: 4px;
+  font-family: var(--ff-mono);
+  text-transform: uppercase;
+}
+
+.manual-body {
+  flex: 1;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.6;
+  text-transform: none;
+  padding: 0 20px 20px;
+  color: #1a1816;
+  font-family: 'Courier New', 'Consolas', monospace;
+  -webkit-overflow-scrolling: touch;
+}
+
+.manual-body::-webkit-scrollbar {
+  width: 6px;
+}
+.manual-body::-webkit-scrollbar-thumb {
+  background: #7a5a2a;
+  border-radius: 3px;
+}
+
+.manual-body h3 {
+  font-family: var(--ff-mono);
+  font-size: 14px;
+  color: #7a1a12;
+  text-transform: uppercase;
+  margin: 20px 0 8px;
+  border-bottom: 1px dashed #c9b99a;
+  padding-bottom: 4px;
+  letter-spacing: 1px;
+}
+
+.manual-body h3:first-child {
+  margin-top: 0;
+}
+
+.manual-body p {
+  margin-bottom: 12px;
+}
+
+.manual-body b {
+  color: #7a1a12;
+}
+
+.manual-body ul {
+  margin: 0 0 12px 20px;
+  padding: 0;
+}
+
+.manual-body li {
+  margin-bottom: 4px;
+}
+
+/* Схемы и диаграммы */
+.manual-diagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+  padding: 12px;
+  border: 1px solid #7a5a2a;
+  background: rgba(120, 90, 50, 0.05);
+  flex-wrap: wrap;
+}
+
+.diag-box {
+  border: 2px solid #1a1816;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 11px;
+  background: #f4ece0;
+  text-align: center;
+  font-family: var(--ff-mono);
+}
+
+.diag-arrow {
+  font-size: 16px;
+  color: #7a5a2a;
+  font-weight: bold;
+}
+
+/* Цветовые маркеры приоритета */
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dot-red { background: #b23a2f; }
+.dot-yellow { background: #c9a227; }
+.dot-green { background: #4a7a3a; }
+
+.manual-footer {
+  margin: 0 20px 20px;
+  padding-top: 10px;
+  border-top: 2px double #7a5a2a;
+  font-size: 10px;
+  text-align: center;
+  color: #7a1a12;
+  flex-shrink: 0;
+  font-family: var(--ff-mono);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Кнопка закрытия */
+.manual-close-btn {
+  display: block;
+  width: calc(100% - 40px);
+  margin: 0 20px 20px;
+  padding: 12px;
+  background: #7a1a12;
+  color: #f4ece0;
+  border: 2px solid #3a0a06;
+  font-family: 'Courier New', 'Consolas', monospace;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.manual-close-btn:active {
+  background: #3a0a06;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 600px) {
+  .manual-box {
+    height: 95vh;
+    max-height: 95vh;
+    transform: rotate(0);
+  }
+  .manual-body {
+    padding: 0 15px 15px;
+    font-size: 12px;
+  }
+  .manual-header {
+    padding: 10px 10px 8px;
+  }
+  .manual-title {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+  .manual-stamp {
+    top: 10px;
+    right: 10px;
+    font-size: 8px;
+    padding: 1px 4px;
+  }
+  .manual-close-btn {
+    width: calc(100% - 30px);
+    margin: 0 15px 15px;
+  }
+  
+  /* --- Дополнительные схемы для техпаспорта --- */
+.manual-scheme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  padding: 12px;
+  border: 1px dashed #7a5a2a;
+  background: rgba(120, 90, 50, 0.03);
+  font-family: var(--ff-mono);
+}
+
+.scheme-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.scheme-cell {
+  border: 2px solid #1a1816;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: bold;
+  background: #f4ece0;
+  text-align: center;
+  min-width: 80px;
+  line-height: 1.2;
+}
+
+.scheme-cell.dim-cell {
+  border-style: dashed;
+  opacity: 0.7;
+}
+
+.scheme-arrow {
+  font-size: 16px;
+  color: #7a5a2a;
+  font-weight: bold;
+}
+
+.scheme-arrow.down {
+  transform: rotate(90deg);
+  margin: -4px 0;
+}
+
+.scheme-caption {
+  font-size: 10px;
+  color: #7a5a2a;
+  margin-top: 4px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Списки спецификаций */
+.manual-spec-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+
+.manual-spec-list li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.manual-spec-list li span:first-child {
+  color: #7a5a2a;
+  font-weight: bold;
+  min-width: 50px;
+
+}
+
