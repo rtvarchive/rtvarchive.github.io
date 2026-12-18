@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<script data-goatcounter="https://rtvarchive.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KVAZAR-580 · RADIUS ARCHIVE | Lost Sounds. Found Forever.</title>
+  <meta name="description" content="KVAZAR-580 — System Protocol (1991). An audio document recovered from the memory of a NII-9 diagnostic terminal. RADIUS ARCHIVE." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <style>
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(11, 13, 20, 0.85);
+      backdrop-filter: blur(5px);
+    }
+    .modal-content {
+      background-color: #0b0d14;
+      margin: 5% auto;
+      padding: 2rem;
+      border: 1px solid #333;
+      width: 90%;
+      max-width: 600px;
+      position: relative;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .close-btn {
+      color: #fff;
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 2rem;
+      font-weight: bold;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .close-btn:hover { color: #ff00ff; }
+    .stream-pill.is-disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="side-rail" aria-label="RADIUS ARCHIVE">
+    <div class="side-rail__mark">RADIUS · ARCHIVE</div>
+    <span class="side-rail__pulse" aria-hidden="true"></span>
+    <div class="side-rail__year">EST. 1976 · RADINSK</div>
+  </aside>
+
+  <header class="topbar">
+    <div class="topbar__signal">
+      <span class="dot" aria-hidden="true"></span>
+      <span>RADIUS ARCHIVE</span>
+    </div>
+    <nav id="primary-nav" aria-label="Primary">
+      <ul class="nav__list" data-nav-list>
+        <li><a class="nav__link" href="index.html" data-testid="nav-home">Home</a></li>
+        <li><a class="nav__link is-active" href="projects.html" data-testid="nav-projects" aria-current="page">Projects</a></li>
+        <li><a class="nav__link" href="archive-room-en.html" data-testid="nav-archive">Archive Room</a></li>
+        <li><a class="nav__link" href="signal-room-en.html" data-testid="nav-signal-room">Signal Room</a></li>
+        <li><a class="nav__link" href="about.html" data-testid="nav-about">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="topbar__languages">
+      <a href="kvazar-580.html" class="language-link is-active" lang="en" aria-current="page" data-testid="lang-en">EN</a>
+      <span aria-hidden="true"> | </span>
+      <a href="ru/kvazar-580.html" class="language-link" lang="ru" data-testid="lang-ru">RU</a>
+    </div>
+
+    <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" data-testid="menu-toggle">Menu</button>
+  </header>
+
+  <main class="page" id="main">
+    <section class="page-head">
+      <p class="page-head__crumb">
+        <a href="index.html">RADIUS ARCHIVE</a> /
+        <a href="projects.html">Projects</a> /
+        KVAZAR-580
+      </p>
+      <h1 class="page-head__title">KVAZAR-<em>580</em></h1>
+
+      <div class="page-head__sub">
+        <p>Technical report on object K-580. The device was seized in 1993 during the liquidation of Sector B (Magniton Studio, NII-9). At the time of seizure, the unit was still powered on. The memory module contained 8 audio recordings (protocols) created automatically after the cessation of external signals. The recordings are a fixation of the machine's internal processes: KR580 chip-based oscillators, a tape transport mechanism, and a vocoder broadcasting technical commands. There are no human vocals.</p>
+        <p style="margin-top: 1.5rem; font-family: var(--ff-mono); font-size: 0.85rem; color: var(--txt-soft);">
+          &gt; Related research: <a href="devices.html#kvazar-580" style="color: var(--neon-cyan); text-decoration: underline;">KVAZAR-580 Control Panel</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="artist-grid" id="artist-list">
+      <article class="artist-card project-detail-card" id="kvazar-580" data-tag="Ambient" data-reveal data-testid="project-detail">
+        <div class="project-detail-layout">
+          <!-- COVER -->
+          <div class="artist-card__portrait" data-testid="project-cover">
+            <span class="artist-card__num">P · 19</span>
+            <img src="assets/img/19-kvazar-580.jpg" alt="KVAZAR-580 — System Protocol" />
+          </div>
+
+          <!-- PROJECT INFO -->
+          <div class="project-detail-info">
+            <h2 class="artist-card__name">KVAZAR-580</h2>
+            <p class="artist-card__genre">Electronics · Audio Document</p>
+            <p class="artist-card__status" data-status="soon" data-testid="project-status">SOON</p>
+            <div class="artist-card__bio">
+              <p>System Protocol — an audio document recovered from the memory of the "Kvazar-580" diagnostic terminal. Eight protocols recorded by the machine in an empty laboratory after the disappearance of the PHASE/ZERO duo operators.</p>
+            </div>
+
+            <!-- STREAMING / LISTEN -->
+            <div class="project-streaming">
+              <p class="project-streaming__label">SOON</p>
+              <div class="project-streaming__links">
+                <button type="button" class="stream-pill is-disabled" data-testid="listen-button" disabled>Listen on all platforms →</button>
+              </div>
+              <p class="project-streaming__availability">
+                Streaming links will be added closer to release.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-detail-spacer"></div>
+
+          <!-- TRACKLIST — RIGHT COLUMN -->
+          <div class="project-tracklist" data-testid="project-tracklist">
+            <div class="project-tracklist__header">
+              <span>TRACKLIST</span>
+              <span>8 PROTOCOLS</span>
+            </div>
+            <ol class="project-tracks">
+              <li><span class="track-number">01</span> <span class="track-title">Initialization</span></li>
+              <li><span class="track-number">02</span> <span class="track-title">KR580VM80A</span></li>
+              <li><span class="track-number">03</span> <span class="track-title">Clock Generator</span></li>
+              <li><span class="track-number">04</span> <span class="track-title">I/O Controller</span></li>
+              <li><span class="track-number">05</span> <span class="track-title">RAM Memory</span></li>
+              <li><span class="track-number">06</span> <span class="track-title">Interference</span></li>
+              <li><span class="track-number">07</span> <span class="track-title">Diagnostics</span></li>
+              <li><span class="track-number">08</span> <span class="track-title">Reset</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- PROJECT FOOTER -->
+        <div class="artist-card__foot">
+          <span>1991 · Audio Document · NII-9</span>
+          <span>8 Protocols</span>
+        </div>
+
+        <!-- ARCHIVE DOSSIER: KVAZAR-580 -->
+        <button class="open-dossier-btn" onclick="toggleDossier('kvazar', this)">
+          <span class="dossier-btn-text">▶ Open Archive Dossier</span>
+        </button>
+        <div id="dossier-kvazar" class="dossier-content">
+          <div class="folder-tabs">
+            <button class="tab is-active" data-tab="photos">ARCHIVAL FRAMES</button>
+            <button class="tab" data-tab="docs">DOCUMENTS</button>
+          </div>
+          <div class="folder-content">
+
+            <!-- Tab 1: Archival frames (8 photos, 5 visible, 3 hidden) -->
+            <div class="tab-pane is-active" id="photos-kvazar">
+              <p class="archive-note">&gt; RECOVERED FROM DEVICE MEMORY: terminal operation frames, 1991.</p>
+              <div class="photo-grid bento-grid">
+
+                <div class="photo-item">
+                  <img src="assets/img/kvazar-580-photo-01.jpg" alt="Initialization" loading="lazy">
+                  <span class="photo-caption">FRAME 01 — Initialization</span>
+                </div>
+
+                <div class="photo-item">
+                  <img src="assets/img/kvazar-580-photo-02.jpg" alt="KR580VM80A" loading="lazy">
+                  <span class="photo-caption">FRAME 02 — KR580VM80A</span>
+                </div>
+
+                <div class="photo-item">
+                  <img src="assets/img/kvazar-580-photo-03.jpg" alt="Clock Generator" loading="lazy">
+                  <span class="photo-caption">FRAME 03 — Clock Generator</span>
+                </div>
+
+                <div class="photo-item">
+                  <img src="assets/img/kvazar-580-photo-04.jpg" alt="I/O Controller" loading="lazy">
+                  <span class="photo-caption">FRAME 04 — I/O Controller</span>
+                </div>
+
+                <div class="photo-item">
+                  <img src="assets/img/kvazar-580-photo-05.jpg" alt="RAM Memory" loading="lazy">
+                  <span class="photo-caption">FRAME 05 — RAM Memory</span>
+                </div>
+
+                <div class="photo-item" data-more hidden>
+                  <img src="assets/img/kvazar-580-photo-06.jpg" alt="Interference" loading="lazy">
+                  <span class="photo-caption">FRAME 06 — Interference</span>
+                </div>
+
+                <div class="photo-item" data-more hidden>
+                  <img src="assets/img/kvazar-580-photo-07.jpg" alt="Diagnostics" loading="lazy">
+                  <span class="photo-caption">FRAME 07 — Diagnostics</span>
+                </div>
+
+                <div class="photo-item" data-more hidden>
+                  <img src="assets/img/kvazar-580-photo-08.jpg" alt="Reset" loading="lazy">
+                  <span class="photo-caption">FRAME 08 — Reset</span>
+                </div>
+
+              </div>
+              <p style="margin-top: 1.25rem; text-align: center;">
+                <button type="button" class="stream-pill" data-more-toggle style="cursor: pointer; background: transparent;">+ Show all archival frames</button>
+              </p>
+            </div>
+
+            <!-- Tab 2: Documents -->
+            <div class="tab-pane" id="docs-kvazar">
+              <p class="archive-note">&gt; DECLASSIFIED DOCUMENTS: fragments of the K-580 case.</p>
+              <div class="doc-list">
+
+                <div class="doc-item">
+                  <div class="doc-secret">TOP SECRET</div>
+                  <h4>TECHNICAL EXAMINATION ACT (1993)</h4>
+                  <p>«During the disbandment of Sector B (Magniton Studio), a self-made diagnostic terminal marked "Kvazar-580" was found in a laboratory cabinet. The device was still powered on. The operators who worked with the device (the duo "PHASE/ZERO") were listed as missing by that time.»</p>
+                </div>
+
+                <div class="doc-item doc-telegram">
+                  <h4>PURPOSE OF THE DEVICE</h4>
+                  <p>«Kvazar was not a synthesizer in the usual sense. Engineers assembled it as an auxiliary unit for generating rhythm and test frequencies. After the cessation of external signals, the machine continued to execute its cycle autonomously.»</p>
+                </div>
+
+                <div class="doc-item">
+                  <h4>PROTOCOL STRUCTURE</h4>
+                  <p>«The eight tracks are not songs, but operational protocols: power check, frequency test, an attempt to send a signal through the ports, memory overflow, signal degradation, self-diagnostics, and final zeroing.»</p>
+                </div>
+
+                <!-- Related object: PHASE/ZERO (2 links: project + devices) -->
+                <div class="doc-item" style="border-left: 4px solid var(--neon-cyan);">
+                  <h4>RELATED OBJECT: PHASE/ZERO</h4>
+                  <p>«The operators of the terminal — the duo PHASE/ZERO — left their own archive dossier. In the recording "Interference", spectral analysis revealed frequencies characteristic of the duo's instruments. The machine had been storing their echo for years.»</p>
+                  <p style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                    <a href="phasezero.html" class="stream-pill" style="background: var(--neon-cyan); border-color: var(--neon-cyan); color: #0b0d14; font-weight: 600; padding: 0.8rem 1.5rem; font-size: 0.85rem;">🎛 Open PHASE/ZERO Project →</a>
+                    <a href="devices.html#kvazar-580" class="stream-pill" style="background: transparent; border-color: var(--neon-cyan); color: var(--neon-cyan); font-weight: 600; padding: 0.8rem 1.5rem; font-size: 0.85rem;">📟 Device Control Panel (devices) →</a>
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="foot" data-testid="footer">
+    <div class="foot__grid">
+      <div class="foot__col">
+        <p class="foot__brand">RADIUS<b>ARCHIVE</b></p>
+        <p class="foot__about">An independent label grown from the archives of the RADIUS Television Center (Radinsk, 1976–1998). Lost sounds. Found forever.</p>
+      </div>
+      <div class="foot__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html" data-testid="footer-nav-home">Home</a></li>
+          <li><a href="projects.html" data-testid="footer-nav-projects">Projects</a></li>
+          <li><a href="archive-room-en.html" data-testid="footer-nav-archive">Archive Room</a></li>
+          <li><a href="signal-room-en.html" data-testid="footer-nav-signal">Signal Room</a></li>
+          <li><a href="devices.html">INSTRUMENTS &amp; DEVICES</a></li>
+          <li><a href="about.html" data-testid="footer-nav-about">About</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h4>Follow the Archive</h4>
+        <ul>
+          <li><a href="ru/index.html">Русская Версия</a></li>
+          <li><a href="https://www.youtube.com/@rtv.archive" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://audius.co/rtv.archive" target="_blank" rel="noopener noreferrer">Audius</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__btm">
+      <span>© <span data-year>2026</span> RADIUS ARCHIVE · RADINSK</span>
+      <span><strong>● ARCHIVE ACTIVE</strong> · EST. 1976</span>
+      <span>LOST · FOUND · RECONSTRUCTED</span>
+    </div>
+  </footer>
+
+  <!-- LISTEN MODAL (PLACEHOLDER) -->
+  <div id="listen-modal" class="modal" data-testid="listen-modal">
+    <div class="modal-content" style="text-align: center;">
+      <span class="close-btn" onclick="closeListenModal()" data-testid="modal-close">&times;</span>
+
+      <img src="assets/img/19-kvazar-580.jpg" alt="KVAZAR-580" style="display: block; margin: 0 auto 1.5rem auto; width: 100%; max-width: 250px; height: auto; border: 1px solid var(--line-mid); border-radius: 4px; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+
+      <h2 class="artist-card__name" style="margin-bottom: 0.5rem;">KVAZAR-580</h2>
+      <p style="color: var(--text-300); margin-bottom: 2rem;">System Protocol (1991)</p>
+
+      <p style="color: var(--txt-soft); font-family: var(--ff-mono); font-size: 0.85rem; margin-bottom: 1.5rem;">Streaming links will be added closer to release.</p>
+
+      <div class="project-streaming__links" style="justify-content: center; gap: 1rem; display: flex; flex-wrap: wrap;" data-testid="platform-links">
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">Apple Music</a>
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">Spotify</a>
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">YouTube Music</a>
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">TIDAL</a>
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">Amazon Music</a>
+        <a class="stream-pill is-disabled" href="#" aria-disabled="true" tabindex="-1">Audiomack</a>
+      </div>
+
+      <div style="margin-top: 2rem;">
+        <button type="button" class="stream-pill" onclick="copyLink()" style="cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; background: transparent;" data-testid="copy-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          Copy Link
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COPY TOAST -->
+  <div id="copy-toast" style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #1a1d27; color: #fff; padding: 0.75rem 1.5rem; border-radius: 4px; border: 1px solid #333; opacity: 0; transition: opacity 0.3s ease; pointer-events: none; z-index: 10000;">
+    Link copied!
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    function openListenModal() {
+      document.getElementById('listen-modal').style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+    function closeListenModal() {
+      document.getElementById('listen-modal').style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+    window.addEventListener('click', function(event) {
+      const modal = document.getElementById('listen-modal');
+      if (event.target == modal) {
+        closeListenModal();
+      }
+    });
+
+    function copyLink() {
+      const urlToCopy = window.location.href.split('?')[0];
+      navigator.clipboard.writeText(urlToCopy).then(() => {
+        const toast = document.getElementById('copy-toast');
+        toast.style.opacity = '1';
+        setTimeout(() => { toast.style.opacity = '0'; }, 2000);
+      });
+    }
+
+    /* Hide/show archival frames (data-more) */
+    (function () {
+      var toggle = document.querySelector('[data-more-toggle]');
+      if (!toggle) return;
+      toggle.addEventListener('click', function () {
+        var items = document.querySelectorAll('#photos-kvazar [data-more]');
+        var hidden = items[0] && items[0].hasAttribute('hidden');
+        items.forEach(function (el) {
+          if (hidden) { el.removeAttribute('hidden'); } else { el.setAttribute('hidden', ''); }
+        });
+        toggle.textContent = hidden ? '− Collapse archival frames' : '+ Show all archival frames';
+      });
+    })();
+
+    window.addEventListener('DOMContentLoaded', function() {
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get('listen') === '1') {
+        openListenModal();
+      }
+    });
+  </script>
+</body>
+</html>
