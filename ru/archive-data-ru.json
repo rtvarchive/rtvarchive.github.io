@@ -69,7 +69,15 @@
       "name": "Ритуал-84",
       "playlists": [
         {
-          "title": "Летняя экспедиция, 84",
+          "title": "Визуальный архив экспедиций (84–88)",
+          "tracks": [
+            { "title": "Летняя экспедиция, 84 (Visual Remaster)", "videoId": "If68EzSCC7E" },
+            { "title": "Заполярный Круг, 86 (Visual Remaster)", "videoId": "dYvBNKbgf7E" },
+            { "title": "Кавказский хребет, 88 (Visual Remaster)", "videoId": "lEKTlBzKrGw" }
+          ]
+        },
+        {
+          "title": "1. Летняя экспедиция, 84",
           "tracks": [
             { "title": "Круг", "videoId": "-Slb7424o0w" },
             { "title": "До рассвета", "videoId": "XjctE0JWTrk" },
@@ -82,7 +90,7 @@
           ]
         },
         {
-          "title": "Заполярный Круг, 86",
+          "title": "2. Заполярный Круг, 86",
           "tracks": [
             { "title": "Мороз", "videoId": "EnO6gVp7Ikw" },
             { "title": "Наст", "videoId": "2AZaMtUzRSw" },
@@ -93,6 +101,20 @@
             { "title": "Сияние", "videoId": "AuQSEiHqquU" },
             { "title": "Улов", "videoId": "Yf-vBrlB0Cg" },
             { "title": "Тишина", "videoId": "LWn7AP482HI" }
+          ]
+        },
+        {
+          "title": "3. Кавказский хребет, 88",
+          "tracks": [
+            { "title": "Предгорья", "videoId": "xnWCmL0gs9g" },
+            { "title": "Камни", "videoId": "myEV-tmn-Uc" },
+            { "title": "Ущелье", "videoId": "efTzcugOqAg" },
+            { "title": "საძოვრები", "videoId": "fdnKWEf2X7I" },
+            { "title": "Эхо гор", "videoId": "r3Oz1GaOlhM" },
+            { "title": "მთაო, მიპასუხე", "videoId": "U0vkbC5xi8w" },
+            { "title": "Высота", "videoId": "L9yerClM2PE" },
+            { "title": "მთის საღამო", "videoId": "ldKHurcT1M8" },
+            { "title": "Возвращение", "videoId": "D7mKZMU4ZeM" }
           ]
         }
       ]
@@ -124,7 +146,8 @@
             { "title": "После дождя", "videoId": "-yV-N_zpJn4" },
             { "title": "По главной улице", "videoId": "ZUpFZUBjChA" },
             { "title": "Вечерние огни", "videoId": "NGEGPfyEOXo" },
-            { "title": "До конечной", "videoId": "mE8PkJHb24U" }
+            { "title": "До конечной", "videoId": "mE8PkJHb24U" },
+            { "title": "Новогодние огни", "videoId": "9cmuX6E8ffs" }
           ]
         }
       ]
@@ -140,6 +163,7 @@
             { "title": "Лунный рынок", "videoId": "mRirJUnnkA0" },
             { "title": "Закрывай глаза", "videoId": "_0_qxLx2uW4" },
             { "title": "Город вверх ногами", "videoId": "e000_zsanD4" },
+			{ "title": "Пусть этот год уходит", "videoId": "SzKhqDcK584" },
             { "title": "Лунный рынок (Камерная версия)", "videoId": "1auKix8vb3o" }
           ]
         }
@@ -261,7 +285,8 @@
             { "title": "Нас не собьёшь!", "videoId": "5oWN8E9gTkE" },
             { "title": "Я помню тебя, как тогда", "videoId": "0li6v4bj9zQ" },
             { "title": "Пока горит огонь", "videoId": "IUJ5evNYvtc" },
-            { "title": "Скажи мне, бог", "videoId": "kl_j6-BDyNc" }
+            { "title": "Скажи мне, бог", "videoId": "kl_j6-BDyNc" },
+            { "title": "Свет в окне", "videoId": "La-aGfF6yTI" }
           ]
         }
       ]
@@ -349,7 +374,6 @@
     }
   ],
   "distributed": [
-  
     {
       "id": "P-03",
       "name": "Ритуал-84",
@@ -361,6 +385,10 @@
         {
           "title": "Заполярный Круг, 86 (Visual Remaster)",
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_mECUWxxmVvLg5gU0qimz4kC5vlJ8977Xs"
+        },
+        {
+          "title": "Кавказский хребет, 88 (Visual Remaster)",
+          "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_"
         }
       ]
     },
@@ -403,8 +431,8 @@
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_kF3w8Uqdjv6wAJ3XmefiojbL_OvMonfdg"
         }
       ]
-	},
-	{
+    },
+    {
       "id": "P-017",
       "name": "Dumbrava Disko",
       "albums": [
@@ -412,8 +440,8 @@
           "title": "Trandafir Electric",
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_ld5AsMchyWbvEas7Q5ciIK58q0Om0ZVnA&si=CbsRef9P0qUyyVK4&drli=1"
         }
-      ]  
-},
+      ]
+    },
     {
       "id": "P-019",
       "name": "КВАЗАР-580",
@@ -426,4 +454,3 @@
     }
   ]
 }
-
