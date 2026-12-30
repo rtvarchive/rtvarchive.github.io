@@ -69,7 +69,15 @@
       "name": "Ritual-84",
       "playlists": [
         {
-          "title": "Summer Expedition, 84",
+          "title": "Complete Expedition Recordings (84–88)",
+          "tracks": [
+            { "title": "Summer Expedition, 84 (Visual Remaster)", "videoId": "If68EzSCC7E" },
+            { "title": "Polar Circle, 86 (Visual Remaster)", "videoId": "dYvBNKbgf7E" },
+            { "title": "Caucasus Ridge, 88 (Visual Remaster)", "videoId": "lEKTlBzKrGw" }
+          ]
+        },
+        {
+          "title": "1. Summer Expedition, 84",
           "tracks": [
             { "title": "Circle", "videoId": "-Slb7424o0w" },
             { "title": "Before Dawn", "videoId": "XjctE0JWTrk" },
@@ -82,7 +90,7 @@
           ]
         },
         {
-          "title": "Polar Circle, 86",
+          "title": "2. Polar Circle, 86",
           "tracks": [
             { "title": "Frost", "videoId": "EnO6gVp7Ikw" },
             { "title": "Crust", "videoId": "2AZaMtUzRSw" },
@@ -93,6 +101,20 @@
             { "title": "Aurora", "videoId": "AuQSEiHqquU" },
             { "title": "The Catch", "videoId": "Yf-vBrlB0Cg" },
             { "title": "Silence", "videoId": "LWn7AP482HI" }
+          ]
+        },
+        {
+          "title": "3. Caucasus Ridge, 88",
+          "tracks": [
+            { "title": "Foothills", "videoId": "xnWCmL0gs9g" },
+            { "title": "Stones", "videoId": "myEV-tmn-Uc" },
+            { "title": "Gorge", "videoId": "efTzcugOqAg" },
+            { "title": "Pasture", "videoId": "fdnKWEf2X7I" },
+            { "title": "Mountain Echo", "videoId": "r3Oz1GaOlhM" },
+            { "title": "Mountain, Answer Me", "videoId": "U0vkbC5xi8w" },
+            { "title": "Altitude", "videoId": "L9yerClM2PE" },
+            { "title": "Mountain Evening", "videoId": "ldKHurcT1M8" },
+            { "title": "Return", "videoId": "D7mKZMU4ZeM" }
           ]
         }
       ]
@@ -124,7 +146,8 @@
             { "title": "After the Rain", "videoId": "-yV-N_zpJn4" },
             { "title": "Along the Main Street", "videoId": "ZUpFZUBjChA" },
             { "title": "Evening Lights", "videoId": "NGEGPfyEOXo" },
-            { "title": "To the Last Stop", "videoId": "mE8PkJHb24U" }
+            { "title": "To the Last Stop", "videoId": "mE8PkJHb24U" },
+            { "title": "New Year's Lights", "videoId": "9cmuX6E8ffs" }
           ]
         }
       ]
@@ -140,6 +163,7 @@
             { "title": "Moonlight Market", "videoId": "mRirJUnnkA0" },
             { "title": "Close Your Eyes", "videoId": "_0_qxLx2uW4" },
             { "title": "City Upside Down", "videoId": "e000_zsanD4" },
+			{ "title": "Let This Year Fade Away", "videoId": "SzKhqDcK584" },
             { "title": "Moonlight Market (Chamber Version)", "videoId": "1auKix8vb3o" }
           ]
         }
@@ -261,7 +285,8 @@
             { "title": "You Can't Break Us!", "videoId": "5oWN8E9gTkE" },
             { "title": "I Remember You Like Back Then", "videoId": "0li6v4bj9zQ" },
             { "title": "While the Fire Burns", "videoId": "IUJ5evNYvtc" },
-            { "title": "Tell Me, God", "videoId": "kl_j6-BDyNc" }
+            { "title": "Tell Me, God", "videoId": "kl_j6-BDyNc" },
+            { "title": "Light in the Window", "videoId": "La-aGfF6yTI" }
           ]
         }
       ]
@@ -349,7 +374,6 @@
     }
   ],
   "distributed": [
-  
     {
       "id": "P-03",
       "name": "Ritual-84",
@@ -361,6 +385,10 @@
         {
           "title": "Polar Circle, 86",
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_mECUWxxmVvLg5gU0qimz4kC5vlJ8977Xs"
+        },
+        {
+          "title": "Caucasus Ridge, 88",
+          "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_"
         }
       ]
     },
@@ -403,8 +431,8 @@
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_kF3w8Uqdjv6wAJ3XmefiojbL_OvMonfdg"
         }
       ]
-	},
-	{
+    },
+    {
       "id": "P-017",
       "name": "Dumbrava Disko",
       "albums": [
@@ -412,8 +440,8 @@
           "title": "Trandafir Electric",
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_ld5AsMchyWbvEas7Q5ciIK58q0Om0ZVnA&si=CbsRef9P0qUyyVK4&drli=1"
         }
-      ]  
-},
+      ]
+    },
     {
       "id": "P-019",
       "name": "KVAZAR-580",
