@@ -413,7 +413,17 @@
           "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_ld5AsMchyWbvEas7Q5ciIK58q0Om0ZVnA&si=CbsRef9P0qUyyVK4&drli=1"
         }
       ]  
+},
+    {
+      "id": "P-019",
+      "name": "КВАЗАР-580",
+      "albums": [
+        {
+          "title": "Системный протокол",
+          "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_lg33uYuCyuYMSNWYHiJW-v2VcKLsIY3WA&si=ISBveWETndBPa0tc&drli=1"
+        }
+      ]
     }
-	
   ]
 }
+
